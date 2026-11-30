@@ -1,4 +1,4 @@
-# Photography Studio Booking System — Phase 1
+# Photography Studio Booking System — Phase 2
 
 Java/Maven/JPA (Hibernate) project with a PostgreSQL database for managing photography studio bookings, clients, employees, packages, and payments.
 
